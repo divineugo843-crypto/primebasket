@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PrimeBasket</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body id="body">
+
+<header>
+  <h1>🛒 PrimeBasket</h1>
+  <p>Shop Smart. Shop Fast.</p>
+</header>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#">Products</a>
+  <button onclick="toggleDark()">🌙 Dark Mode</button>
+  <span class="cart" onclick="openCart()">🛒 Cart: <span id="count">0</span></span>
+</nav>
+
+<section class="products">
+
+<div class="card">
+<img src="https://via.placeholder.com/300">
+<h3>Fashion Sneakers</h3>
+<p>$25</p>
+<button onclick="addCart('Sneakers')">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/300">
+<h3>Wireless Headphones</h3>
+<p>$40</p>
+<button onclick="addCart('Headphones')">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/300">
+<h3>Smart Watch</h3>
+<p>$60</p>
+<button onclick="addCart('Watch')">Add to Cart</button>
+</div>
+
+</section>
+
+<!-- CART POPUP -->
+<div id="cartBox" class="cartBox">
+<h2>Your Cart</h2>
+<ul id="cartItems"></ul>
+<button class="checkout">Checkout</button>
+<button onclick="closeCart()">Close</button>
+</div>
+
+<footer>
+<p>© 2026 PrimeBasket Store</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
